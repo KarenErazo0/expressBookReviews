@@ -2,3 +2,7 @@
 node_modules
 
 
+
+.history/
+final_project/cookies.txt
+node_modules/
